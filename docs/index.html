@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CyberSec-Ethical-Hacking — Workshop promo site</title>
+  <meta name="description" content="Static HTML and CSS site that promotes a Cybersecurity and Ethical Hacking workshop at Atria IT, with outcomes, objectives, and faculty credits.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0b0b0b">
+  <link rel="canonical" href="https://siddhubn.github.io/CyberSec-Ethical-Hacking/">
+  <meta property="og:title" content="CyberSec-Ethical-Hacking">
+  <meta property="og:description" content="Static HTML and CSS site that promotes a Cybersecurity and Ethical Hacking workshop at Atria IT, with outcomes, objectives, and faculty credits.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://siddhubn.github.io/CyberSec-Ethical-Hacking/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#content">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#content">CyberSec-Ethical-Hacking</a>
+      <nav class="site-nav" aria-label="Sections">
+        <ul>
+          <li><a href="#what">What it is</a></li>
+          <li><a href="#used">Where it's used</a></li>
+          <li><a href="#run">Run locally</a></li>
+          <li><a href="#stack">Tech stack</a></li>
+          <li><a href="#future">Future scope</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="content">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="kicker">HTML · CSS</p>
+          <h1 id="content" tabindex="-1">CyberSec-Ethical-Hacking</h1>
+          <p class="tagline">A static page that presents the Cybersecurity and Ethical Hacking workshop: goals, outcomes, and topics.</p>
+          <ul class="badges" aria-label="Technologies">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>Google Fonts</li>
+          </ul>
+          <div class="hero-actions">
+            <a class="btn btn-github" href="https://github.com/Siddhubn/CyberSec-Ethical-Hacking">View on GitHub</a>
+            <a class="btn btn-live" href="app/">Live Preview</a>
+          </div>
+        </div>
+        <aside class="hero-aside">
+          <svg class="mark" viewBox="0 0 160 160" fill="none" aria-hidden="true">
+            <rect x="18" y="18" width="124" height="124" stroke="#e10600" stroke-width="3"/>
+            <path d="M40 80h80M80 40v80" stroke="#ffffff" stroke-width="3"/>
+            <circle cx="80" cy="80" r="28" stroke="#ffffff" stroke-width="3"/>
+            <circle cx="80" cy="80" r="10" fill="#e10600"/>
+            <rect x="52" y="52" width="12" height="12" fill="#ffffff"/>
+            <rect x="96" y="52" width="12" height="12" fill="#ffffff"/>
+            <rect x="52" y="96" width="12" height="12" fill="#ffffff"/>
+            <rect x="96" y="96" width="12" height="12" fill="#ffffff"/>
+          </svg>
+          <dl class="aside-facts">
+            <div>
+              <dt>Format</dt>
+              <dd>static HTML and CSS</dd>
+            </div>
+            <div>
+              <dt>Folder</dt>
+              <dd><code>workshop/</code> in the repo</dd>
+            </div>
+            <div>
+              <dt>Scripts</dt>
+              <dd>none in the page yet</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="what" aria-labelledby="what-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">01</p>
+          <h2 id="what-heading">What it is</h2>
+        </div>
+        <div class="prose">
+          <p>This repository holds a single static website for a Cybersecurity and Ethical Hacking workshop. The page lives under <code>workshop/</code>. There is no build step and no JavaScript file in that folder.</p>
+          <p>The header shows the Atria IT and ISE logos next to a glitch-styled title. Below that, Instagram credits name Deva Kumar S for scripting and Siddharth B N for development. The main blocks cover workshop outcomes, four topic images, and a grid of learning objectives.</p>
+          <p>The footer credits Dr. Rajesha S (Principal, Atria IT), Dr. Deepak N R (Professor and Head, Dept of ISE), and Dr. Jyothi Metan (Associate Prof, Dept of ISE). The README and <code>LICENSE.txt</code> mark the project as educational and MIT-licensed.</p>
+        </div>
+        <div class="card-grid">
+          <article class="card">
+            <h3>Header and goal</h3>
+            <p>The top block states the goal in plain text: give participants key cybersecurity principles, threats, and strategies. Logos load from <code>imgs/AIT-Primary.png</code> and <code>imgs/ise_logo.png</code>.</p>
+          </article>
+          <article class="card">
+            <h3>Workshop outcome</h3>
+            <p>Lists three outcomes: spotting phishing, malware, and social engineering; using password management, encryption, and MFA; and understanding VPNs and firewalls.</p>
+          </article>
+          <article class="card">
+            <h3>Topic images</h3>
+            <p>Four cards use local JPEGs under <code>imgs/</code> and label data encryption, network security, phishing defense, and incident response.</p>
+          </article>
+          <article class="card">
+            <h3>Objectives grid</h3>
+            <p>Four topics: cybersecurity basics and the CIA triad; password management and MFA; safe browsing and email security; and network security for home Wi-Fi and VPNs.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="used" aria-labelledby="used-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">02</p>
+          <h2 id="used-heading">Where it's used</h2>
+        </div>
+        <div class="prose">
+          <p>The page is a workshop handout on the web. You open it in a browser to read the agenda-style content. It is not an interactive lab or a hosted hacking tool.</p>
+        </div>
+        <div class="split-grid">
+          <article class="card">
+            <h3>Before a session</h3>
+            <p>Share the outcomes and objectives so attendees know what the workshop covers.</p>
+          </article>
+          <article class="card">
+            <h3>On campus pages</h3>
+            <p>Keep the Atria IT and ISE branding and the faculty footer with the organizers named in the markup.</p>
+          </article>
+          <article class="card">
+            <h3>As a static demo</h3>
+            <p>Host the HTML and CSS as-is. Relative paths under <code>workshop/</code> (or <code>docs/app/</code> on Pages) stay local to that folder.</p>
+          </article>
+          <article class="card">
+            <h3>For education only</h3>
+            <p>The README disclaimer says the project demonstrates ethical hacking topics for learning and should not be used for malicious work.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="run" aria-labelledby="run-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">03</p>
+          <h2 id="run-heading">Run it locally</h2>
+        </div>
+        <div class="prose">
+          <h3>Prerequisites</h3>
+          <ul class="plain-list">
+            <li>A current web browser.</li>
+            <li>Git, if you clone from GitHub. The README only lists the clone step; there is no package manager or server in the repo.</li>
+          </ul>
+        </div>
+
+        <div class="copyable">
+          <div class="code-bar">
+            <p class="block-label">Clone</p>
+            <div class="copy">
+            <button type="button" class="copy-button" command="--copy" commandfor="cmd-clone" aria-label="Copy clone command">
+              <svg class="icon icon-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+              <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"></use></svg>
+            </button>
+            <span class="tip" role="status"></span>
+            </div>
+          </div>
+          <pre tabindex="0"><code id="cmd-clone">git clone https://github.com/Siddhubn/CyberSec-Ethical-Hacking/</code></pre>
+        </div>
+        <p>That clone line is the only setup command in the README. The fence in the README stops there, with no <code>cd</code> or open step.</p>
+
+        <div class="copyable">
+          <div class="code-bar">
+            <p class="block-label">Open the workshop page</p>
+            <div class="copy">
+            <button type="button" class="copy-button" command="--copy" commandfor="cmd-open" aria-label="Copy path to the workshop page">
+              <svg class="icon icon-copy" aria-hidden="true"><use href="#i-copy"></use></svg>
+              <svg class="icon icon-check" aria-hidden="true"><use href="#i-check"></use></svg>
+            </button>
+            <span class="tip" role="status"></span>
+            </div>
+          </div>
+          <pre tabindex="0"><code id="cmd-open">CyberSec-Ethical-Hacking/workshop/index.html</code></pre>
+        </div>
+        <p>Open that file in a browser. Styles load from <code>style/style.css</code>. Images load from <code>imgs/</code>. The same page is also copied under <code>docs/app/</code> for the Pages Live Preview.</p>
+        <ul class="route-list">
+          <li><code>workshop/index.html</code> source page in the repo</li>
+          <li><code>docs/app/index.html</code> same page under the showcase folder</li>
+          <li><code>docs/index.html</code> this showcase</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="stack" aria-labelledby="stack-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">04</p>
+          <h2 id="stack-heading">Tech stack</h2>
+        </div>
+        <ul class="stack">
+          <li>
+            <strong>HTML5</strong>
+            <p>Single page at <code>workshop/index.html</code>: header, Instagram credits, outcomes, symbol cards, objectives, and footer.</p>
+          </li>
+          <li>
+            <strong>CSS3</strong>
+            <p>Layout and effects in <code>workshop/style/style.css</code> (linked from the page). A second copy exists at <code>workshop/style.css</code> and is not linked.</p>
+          </li>
+          <li>
+            <strong>Google Fonts</strong>
+            <p>The page loads Orbitron, Silkscreen, Protest Guerrilla, New Amsterdam, Arbutus, and Varela from Google Fonts.</p>
+          </li>
+          <li>
+            <strong>Local images</strong>
+            <p>Workshop photos and logos under <code>workshop/imgs/</code>. Matching files also sit in the <code>workshop/</code> root but the markup points at <code>imgs/</code>.</p>
+          </li>
+          <li>
+            <strong>Remote assets</strong>
+            <p>Background and header GIFs from external hosts, plus the Wikimedia Instagram icon used in the credits row.</p>
+          </li>
+          <li>
+            <strong>No JavaScript</strong>
+            <p>There is no <code>.js</code> file under <code>workshop/</code>. The README lists JavaScript as something to add later if needed.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="future" aria-labelledby="future-heading">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-index">05</p>
+          <h2 id="future-heading">Future scope</h2>
+        </div>
+        <div class="prose">
+          <p>These are the next steps already implied by the files and the README, not a new product plan.</p>
+        </div>
+        <ol class="steps">
+          <li>Finish the README setup section. It stops after the clone command and never says how to open <code>workshop/index.html</code>.</li>
+          <li>Add the JavaScript the README already mentions for future interactivity, or drop that line if the page stays static.</li>
+          <li>Remove or use the unused duplicates: <code>workshop/style.css</code> next to the linked <code>workshop/style/style.css</code>, and the JPEG/PNG copies in the <code>workshop/</code> root beside <code>workshop/imgs/</code>.</li>
+          <li>Align the license filename. The README points at <code>LICENSE</code>; the file on <code>main</code> is <code>LICENSE.txt</code>.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>Built by <a href="https://github.com/Siddhubn">Siddharth B N</a></p>
+    </div>
+  </footer>
+
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true">
+    <symbol id="i-copy" viewBox="0 0 24 24">
+      <rect x="8" y="8" width="12" height="12" fill="none" stroke="currentColor" stroke-width="1.75"></rect>
+      <path d="M16 8V5H4v12h3" fill="none" stroke="currentColor" stroke-width="1.75"></path>
+    </symbol>
+    <symbol id="i-check" viewBox="0 0 24 24">
+      <path d="M5 12.5 10 17.5 19 7.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"></path>
+    </symbol>
+  </svg>
+  <script src="script.js"></script>
+</body>
+</html>

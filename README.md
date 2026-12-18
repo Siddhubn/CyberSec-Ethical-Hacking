@@ -1,5 +1,7 @@
 # Cybersecurity & Ethical Hacking Workshop Website
 
+**Live site:** https://siddhubn.github.io/CyberSec-Ethical-Hacking/
+
 ## Overview
 This website was designed to promote and provide details about a **Cybersecurity & Ethical Hacking Workshop**. The site includes sections that explain the goals, outcomes, and objectives of the workshop, along with information on key cybersecurity topics.
 
